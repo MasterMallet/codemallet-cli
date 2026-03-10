@@ -1,0 +1,70 @@
+{
+	"name": "codemallet-cli",
+	"version": "0.1.0",
+	"description": "Tap your codebase. Reveal hidden value. AI-powered code quality audit tool - Monitor code quality in the age of AI-assisted development",
+	"main": "dist/types/index.js",
+	"types": "dist/types/index.d.ts",
+	"bin": {
+		"codemallet": "dist/cli/index.js"
+	},
+	"files": [
+		"dist",
+		"README.md",
+		"LICENSE"
+	],
+	"scripts": {
+		"dev": "tsx src/cli/index.ts",
+		"build": "tsc && tsc-alias",
+		"test": "vitest run",
+		"test:coverage": "vitest --coverage",
+		"lint": "biome lint src",
+		"format": "biome format --write src",
+		"prepublishOnly": "npm run build"
+	},
+	"keywords": [
+		"code-quality",
+		"static-analysis",
+		"ai",
+		"refactoring",
+		"technical-debt",
+		"cli",
+		"linter",
+		"complexity",
+		"maintainability",
+		"code-review",
+		"cyclomatic-complexity",
+		"code-audit",
+		"codemallet"
+	],
+	"author": "MasterMallet <yuhei-daikoku@mastermallet.com>",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "https://github.com/MasterMallet/codemallet-cli.git"
+	},
+	"bugs": {
+		"url": "https://github.com/MasterMallet/codemallet-cli/issues"
+	},
+	"homepage": "https://github.com/MasterMallet/codemallet-cli#readme",
+	"packageManager": "pnpm@10.19.0",
+	"dependencies": {
+		"@babel/parser": "^7.29.0",
+		"@babel/traverse": "^7.29.0",
+		"@babel/types": "^7.29.0",
+		"chalk": "^5.6.2",
+		"commander": "^14.0.3",
+		"fast-glob": "^3.3.3",
+		"fs-extra": "^11.3.4",
+		"ora": "^9.3.0"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.4.6",
+		"@types/babel__traverse": "^7.28.0",
+		"@types/fs-extra": "^11.0.4",
+		"tsc-alias": "^1.8.16",
+		"tsx": "^4.21.0",
+		"typescript": "^5.9.3",
+		"vite-tsconfig-paths": "^6.1.1",
+		"vitest": "^4.0.18"
+	}
+}

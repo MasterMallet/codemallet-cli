@@ -1,0 +1,47 @@
+{
+	"compilerOptions": {
+		// 出力設定
+		"target": "ES2022",
+		"module": "NodeNext",
+		"moduleResolution": "NodeNext",
+		"outDir": "./dist",
+		"rootDir": "./src",
+
+		// 型チェック強化
+		"strict": true,
+		"noUnusedLocals": true,
+		"noUnusedParameters": true,
+		"noImplicitReturns": true,
+		"noFallthroughCasesInSwitch": true,
+		"noUncheckedIndexedAccess": true,
+		"exactOptionalPropertyTypes": true,
+
+		// インポート設定
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"resolveJsonModule": true,
+		"isolatedModules": true,
+
+		// パス設定
+		"baseUrl": ".",
+		"paths": {
+			"@/*": ["src/*"],
+			"@cli/*": ["src/cli/*"],
+			"@core/*": ["src/core/*"],
+			"@utils/*": ["src/utils/*"]
+		},
+
+		// デコレーター等
+		"experimentalDecorators": true,
+		"emitDecoratorMetadata": true,
+
+		// その他
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true,
+		"declaration": true,
+		"declarationMap": true,
+		"sourceMap": true
+	},
+	"include": ["src/**/*"],
+	"exclude": ["node_modules", "dist", "**/*.test.ts", "**/*.spec.ts"]
+}
